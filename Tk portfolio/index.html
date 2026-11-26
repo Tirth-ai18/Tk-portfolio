@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tirth Kankrecha — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="cg"></div><div id="cd"></div>
+<div id="bar"></div>
+<header>
+  <a class="logo" href="#home">T<b>K</b></a>
+  <nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#journey">Journey</a><a href="#terminal">Terminal</a><a href="#contact">Contact</a><button class="tg" id="tg" aria-label="Toggle theme">◐</button></nav>
+</header>
+<div id="ld"><div><span class="tag">Initializing Tirth’s personal universe</span><b id="ln">0%</b></div></div>
+<button class="ab" id="ab" aria-label="Open portfolio assistant">Ask</button>
+<div class="ap" id="ap" hidden><b>Portfolio assistant</b><p class="mut" id="am" style="margin:8px 0;font-size:15px">Hi! Ask me about Tirth.</p><div class="chips"><button class="chip" data-q="about">About</button><button class="chip" data-q="projects">Projects</button><button class="chip" data-q="contact">Contact</button></div><p class="mut" style="font-size:12px;margin:10px 0 0">Scripted guide, not a live AI.</p></div>
+
+<section id="home" class="hero">
+  <div>
+    <p class="tag">● Available for learning and collaboration</p>
+    <p class="tag" style="margin:0;color:var(--mut)">Hello, world. I’m</p>
+    <h1>Tirth <span>Kankrecha</span></h1>
+    <p class="tag" style="color:var(--c2);margin:0 0 14px">Exploring technology and innovation</p>
+    <p style="font-size:20px;max-width:30em">A 19-year-old student curious about technology, creative code and the ideas shaping tomorrow.</p>
+    <div class="btns"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Let’s connect</a></div>
+  </div>
+  <div class="frame"><img src="tirth.jpg" alt="Tirth Kankrecha in a pink sweatshirt and sunglasses on a rooftop"><small>Tirth / 19</small><em class="fl f1">01 / Build { }</em><em class="fl f2">02 / Explore ✳</em></div>
+</section>
+
+<section id="about">
+  <p class="tag">01 / The human behind the code</p>
+  <h2>Curiosity is my starting point.</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:32px">
+    <div>
+      <p>I’m Tirth, a student who enjoys learning how things work and building small ideas into real projects.</p>
+      <p>I believe progress comes from staying curious, trying new things and improving one idea at a time.</p>
+      <p class="mut"><em>“Stay curious. Keep creating. Let the work speak.”</em></p>
+    </div>
+    <div class="card data">
+      <div><span class="mut">Name</span><b>Tirth Kankrecha</b></div>
+      <div><span class="mut">Age</span><b>19</b></div>
+      <div><span class="mut">Education</span><b>AIML (AI &amp; Machine Learning)</b></div>
+      <div><span class="mut">Focus</span><b>Technology · Coding</b></div>
+      <div><span class="mut">Mode</span><b>Learning and building</b></div>
+      <div><span class="mut">Beyond tech</span><b>Cricket · BGMI</b></div>
+      <div><span class="mut">Location</span><b>India</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <p class="tag">02 / My toolkit</p>
+  <h2>Tools for the next idea.</h2>
+  <p class="mut">Pick an area to see what I’m working on.</p>
+  <div class="chips" id="chips"></div>
+  <div class="card" id="skinfo"></div>
+  <div class="grid dash">
+    <div class="card"><h3>Programming</h3><p class="mut" style="margin:0">Practice and foundations</p><i style="--w:70%"></i></div>
+    <div class="card"><h3>Web</h3><p class="mut" style="margin:0">Building page by page</p><i style="--w:55%"></i></div>
+    <div class="card"><h3>AI</h3><p class="mut" style="margin:0">Active exploration</p><i style="--w:45%"></i></div>
+    <div class="card"><h3>Hardware</h3><p class="mut" style="margin:0">Arduino prototyping</p><i style="--w:60%"></i></div>
+  </div>
+  <p class="mut" style="font-size:14px">Bars show where my focus is right now, not a skill rating.</p>
+</section>
+
+<section id="projects">
+  <p class="tag">03 / Selected experiments</p>
+  <h2>Ideas made tangible.</h2>
+  <div class="card pj">
+    <div>
+      <p class="tag" style="margin:0">Hardware · In development · Built with Jevin</p>
+      <h3 style="font-size:26px;margin:.2em 0">Morse Code Communication Machine</h3>
+      <p>A communication machine built on an Arduino Uno. It turns text into Morse code, combining hardware and programming, with AI as part of the project brief.</p>
+      <div class="tools"><span>Arduino Uno</span><span>Programming</span><span>AI</span><span>Communication</span></div>
+      <details class="cs"><summary>Open project notes</summary>
+        <p><b>Focus.</b> A machine that sends messages using Morse code.</p>
+        <p><b>Tools.</b> Arduino Uno, programming, AI exploration.</p>
+        <p><b>Next.</b> Circuit details, code, photos and a working demo.</p>
+      </details>
+    </div>
+    <div>
+      <p class="mut" style="margin:0 0 6px">Morse code, shown for “HELLO”</p>
+      <div id="mw"></div>
+      <p class="mut" style="font-size:14px;margin-top:14px">A dot is a short signal and a dash is a long one.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>More experiments</h3><p class="mut" style="margin:0">New builds will be added here as they take shape.</p></div>
+</section>
+
+<section id="certificates">
+  <p class="tag">04 / Credential archive</p>
+  <h2>Proof of progress.</h2>
+  <div class="card"><p class="mut" style="margin:0">Certificates from courses, workshops and achievements will be added here.</p></div>
+</section>
+
+<section id="journey">
+  <p class="tag">05 / The journey</p>
+  <h2>Every expert was once a beginner.</h2>
+  <div class="tl">
+    <div><b>Now</b><p class="mut" style="margin:4px 0 0">Pursuing AIML (AI and Machine Learning), building strong foundations in computing and exploring new technology, including a Morse code communication machine on Arduino Uno.</p></div>
+    <div><b>Ongoing</b><p class="mut" style="margin:4px 0 0">Learning by building: small experiments, hands-on projects and steady practice.</p></div>
+    <div><b>Next</b><p class="mut" style="margin:4px 0 0">Growing as a creator, staying open to learning and collaboration.</p></div>
+  </div>
+</section>
+
+<section id="terminal">
+  <p class="tag">06 / Direct access</p>
+  <h2>Talk to the terminal.</h2>
+  <div class="term" onclick="cmd.focus()">
+    <div id="out">Welcome to Tirth’s portfolio terminal.
+Type help to see the commands.
+</div>
+    <div><span class="pr">tirth@portfolio:~$</span> <input id="cmd" autocomplete="off" aria-label="Terminal command"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <p class="tag">07 / Open a channel</p>
+  <h2>Have an idea? Let’s build.</h2>
+  <p class="mut" style="max-width:34em">Interested in a project, collaboration or learning opportunity? Send a message and I’ll get back to you.</p>
+  <div class="btns"><a class="btn p" href="mailto:tirthkakrecha@gmail.com">tirthkakrecha@gmail.com</a><a class="btn" href="tel:+919316699302">+91 93166 99302</a><a class="btn" href="https://wa.me/919316699302">WhatsApp</a><a class="btn" href="https://github.com/">GitHub</a><a class="btn" href="https://www.linkedin.com/">LinkedIn</a></div>
+</section>
+
+<footer>© Tirth Kankrecha · 2026 · Designed with curiosity.</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
